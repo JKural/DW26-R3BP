@@ -1,0 +1,19 @@
+\documentclass[tikz, border=5pt]{standalone}
+
+\usepackage[T1]{fontenc}
+\usepackage{tikz}
+\usetikzlibrary{positioning}
+\usetikzlibrary{decorations.markings}
+
+\begin{document}
+\begin{tikzpicture}
+  % \draw [help lines] (-5, -5) grid (5, 5);
+  \fill (0, 0) circle (0.5) node[below left=0.5] {\(q_{1}\)};
+  \draw[-{stealth}] (0, 0) -- +(8*0.11, 8*0.03) node[above left] {\(a_{1}\)};
+  \fill (7, 2) circle (0.3) node[above right=0.3] {\(q_{2}\)};
+  \draw[-{stealth}] (7, 2) -- +(8*-0.18, 8*-0.05) node[above left] {\(a_{2}\)};
+  \fill (1, 8) circle (0.05) node[below left=0.05] {\(q_{3}\)};
+  \draw[-{stealth}] (1, 8) -- +(8*-0.04, 8*-0.72) node[above left] {\(a_{3}\)};
+\end{tikzpicture}
+\end{document}
+
