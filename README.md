@@ -8,12 +8,20 @@ Warsztaty z ograniczonego problemu 3 ciał na Dzień Wydziału WMII 2026
 
 Aby uruchomić wymagane są są pakiety:
 
-- `jupyterlab`
+- `jupyter`
 - `numpy`
 - `scipy`
 - `matplotlib`
 
-Powinny one być już zainstalowane na pracownianych komputerach.
+Można je pobrać wywołując w terminalu następujące polecenia:
+
+```bash
+python -m venv venv
+source venv/bin/activate
+python -m pip install numpy scipy matplotlib jupyter
+```
+
+Polecenia te stworzą i przygotują wirtualne środowisko.
 
 ### Pobieranie
 
